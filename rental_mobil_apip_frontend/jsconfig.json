@@ -1,0 +1,10 @@
+{
+  "module": "ESNext", 
+  "moduleResolution": "bundler",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}

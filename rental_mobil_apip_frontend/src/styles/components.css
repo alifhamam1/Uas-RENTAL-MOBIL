@@ -1,0 +1,47 @@
+/* Custom component classes */
+
+/* Add component-level classnames here, for example: */
+/*
+.btn-primary { @apply inline-flex items-center justify-center rounded-md bg-primary text-primary-foreground px-4 py-2 font-medium shadow transition-colors hover:bg-primary/90; }
+*/
+
+/* Hero Swiper styling */
+.hero-container {
+  /* Inner shadow */
+  box-shadow: inset 0 12px 36px rgba(0, 0, 0, 0.12),
+    inset 0 -8px 24px rgba(0, 0, 0, 0.06);
+  background: var(--color-card);
+}
+
+.hero-swiper {
+  --swiper-navigation-size: 16px; /* arrow glyph size */
+}
+
+.hero-swiper .swiper-button-prev,
+.hero-swiper .swiper-button-next {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  box-shadow: var(--shadow-md);
+}
+
+.hero-swiper .swiper-button-prev:after,
+.hero-swiper .swiper-button-next:after {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.hero-swiper .swiper-pagination-bullets .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  border: 2px solid var(--color-primary);
+  background: transparent;
+  opacity: 1;
+}
+
+.hero-swiper .swiper-pagination-bullet-active {
+  background: var(--color-primary);
+}

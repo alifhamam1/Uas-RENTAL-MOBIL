@@ -1,0 +1,14 @@
+/* Tailwind base */
+@import "tailwindcss";
+
+/* Project styles: keep all @import before any other statements */
+@import "./fonts.css";
+@import "./theme.css";
+@import "./base.css";
+@import "./shadcn.css";
+@import "./components.css";
+@import "./utilities.css";
+
+/* Plugins */
+@plugin "tailwindcss-animate";
+

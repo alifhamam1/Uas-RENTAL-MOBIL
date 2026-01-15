@@ -1,0 +1,4 @@
+/* Project base styles */
+body {
+  @apply w-screen overflow-x-hidden;
+}
